@@ -1,7 +1,8 @@
 # 💫 About Me
 
 🔭 I'm **Riaz Pasha Shaik** — a **Senior Data & AI Engineer** with **8+ years** building enterprise-scale lakehouse platforms and production AI systems.<br>
-🏭 Currently engineering **global supply-chain analytics** for **250+ stakeholders** at a **Fortune 100** company — processing 300–400M records per snapshot that accumulate into billions of rows.<br>
+🏰 Currently building **identity, privacy, and audience data pipelines** at **The Walt Disney Company** (contract) — 30B+ streaming records across Disney+, Hulu, and ESPN.<br>
+🏭 Previously engineered **global supply-chain analytics** for **250+ stakeholders** at **Nike** — processing 300–400M records per snapshot that accumulate into billions of rows.<br>
 🩺 Deep domain experience in **healthcare data** — ICD-10 / CPT / NDC / NPI, HIPAA-compliant pipelines, HL7 / FHIR, and Real-World Evidence (RWE).<br>
 🤖 Building **agentic AI** on Databricks Mosaic AI — LangGraph, MCP, and RAG over governed enterprise data.<br>
 🌱 Shipping open-source data tooling for **Delta Lake** and **PySpark**.<br>
@@ -47,9 +48,9 @@
 
 # 📊 GitHub Stats
 
-![](https://github-readme-stats.vercel.app/api?username=riazshaik-nm&theme=dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
+![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=riazshaik-nm&theme=github_dark)<br/>
 ![](https://github-readme-streak-stats.herokuapp.com/?user=riazshaik-nm&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=riazshaik-nm&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=riazshaik-nm&theme=github_dark)
 
 ---
 <p align="center"><i>Production-grade systems grounded in governed data, clean architecture, and measurable business impact.</i></p>
