@@ -6,10 +6,10 @@
 🩺 Deep domain experience in **healthcare data** — ICD-10 / CPT / NDC / NPI, HIPAA-compliant pipelines, HL7 / FHIR, and Real-World Evidence (RWE).<br>
 🤖 Building **agentic AI** on Databricks Mosaic AI — LangGraph, MCP, and RAG over governed enterprise data.<br>
 🌱 Shipping open-source data tooling for **Delta Lake** and **PySpark**.<br>
-🔗 Portfolio: **[riazshaik-nm.github.io](https://riazshaik-nm.github.io/)**
+🔗 Portfolio: **[riazshaik-nm.github.io/about](https://riazshaik-nm.github.io/about/)**
 
 ## 🌐 Socials
-[![Portfolio](https://img.shields.io/badge/Portfolio-221d16?style=for-the-badge&logo=githubpages&logoColor=white)](https://riazshaik-nm.github.io/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-221d16?style=for-the-badge&logo=githubpages&logoColor=white)](https://riazshaik-nm.github.io/about/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/riaz-p-s-8542b38a)
 [![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:riazshaik712@gmail.com)
 
